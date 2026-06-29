@@ -1,0 +1,9 @@
+.DS_Store
+**/.DS_Store
+node_modules/
+dist/
+.env
+.env.*
+
+# Local archive repositories
+archive/legacy-codex-agent-md-project-repo/
